@@ -30,11 +30,13 @@ export type Course = {
   completionRate: number;
   thumbnailLabel: string;
   accent: string;
+  imageUrl?: string;
   instructor: {
     name: string;
     role: string;
     bio: string;
     company: string;
+    avatarUrl?: string;
   };
   outcomes: string[];
   curriculum: CurriculumSection[];
@@ -97,11 +99,13 @@ export const courses: Course[] = [
     completionRate: 78,
     thumbnailLabel: "Growth",
     accent: "from-[#FFD60A] via-[#FFEE88] to-white",
+    imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Maya Solis",
       role: "Head of Growth",
       company: "Northstar Studio",
       bio: "Maya has led lifecycle and acquisition strategy for SaaS launches that crossed seven figures in ARR.",
+      avatarUrl: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Create AI-assisted growth loops that keep campaigns shipping weekly.",
@@ -154,11 +158,13 @@ export const courses: Course[] = [
     completionRate: 73,
     thumbnailLabel: "Funnels",
     accent: "from-[#F8B4FF] via-[#7C4DFF] to-[#1E0A3C]",
+    imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Jordan Park",
       role: "Revenue Systems Consultant",
       company: "Signal Loop",
       bio: "Jordan builds automated growth systems for education and media brands that need operational clarity.",
+      avatarUrl: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Map the entire funnel and diagnose drop-off by stage.",
@@ -203,11 +209,13 @@ export const courses: Course[] = [
     completionRate: 81,
     thumbnailLabel: "Motion",
     accent: "from-[#FFD60A] via-[#FF9D00] to-[#FF5E5B]",
+    imageUrl: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Leena Brooks",
       role: "Motion Design Director",
       company: "Framehouse",
       bio: "Leena has crafted launch visuals and motion systems for online education brands and creator products.",
+      avatarUrl: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Turn static course brands into animated teaching moments.",
@@ -251,11 +259,13 @@ export const courses: Course[] = [
     completionRate: 76,
     thumbnailLabel: "Portfolio",
     accent: "from-white via-[#FFD60A] to-[#D6C3FF]",
+    imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Rhea Patel",
       role: "Creative Strategist",
       company: "Current Form",
       bio: "Rhea helps designers turn portfolios into clear business assets instead of passive galleries.",
+      avatarUrl: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Clarify your positioning and ideal project mix.",
@@ -299,11 +309,13 @@ export const courses: Course[] = [
     completionRate: 84,
     thumbnailLabel: "Next.js",
     accent: "from-[#5EF2C7] via-[#35B8FF] to-[#1E0A3C]",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Theo Winters",
       role: "Frontend Architect",
       company: "K2 Digital Media",
       bio: "Theo designs production-ready web experiences that balance brand expression with frontend rigor.",
+      avatarUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Build scalable App Router structures with shared components.",
@@ -356,11 +368,13 @@ export const courses: Course[] = [
     completionRate: 71,
     thumbnailLabel: "Automation",
     accent: "from-[#B8FF6B] via-[#5EF2C7] to-white",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
     instructor: {
       name: "Chris Molina",
       role: "Automation Builder",
       company: "Opswave",
       bio: "Chris helps lean teams stitch tools together so the business moves faster without adding headcount.",
+      avatarUrl: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80",
     },
     outcomes: [
       "Choose the right automation layer for different workflows.",

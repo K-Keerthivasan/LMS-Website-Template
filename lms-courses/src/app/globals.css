@@ -111,11 +111,12 @@
 
 @layer components {
   .page-shell {
-    @apply mx-auto w-full max-w-7xl px-6 lg:px-8;
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
 
   .glass-panel {
-    @apply rounded-[32px] border border-white/15 bg-white/70 shadow-[0_24px_60px_rgba(30,10,60,0.08)] backdrop-blur-md
-           dark:border-white/8 dark:bg-white/5 dark:shadow-[0_24px_60px_rgba(0,0,0,0.4)];
+    @apply rounded-[28px] border border-white/15 bg-white/70 shadow-[0_24px_60px_rgba(30,10,60,0.08)] backdrop-blur-md
+           dark:border-white/8 dark:bg-white/5 dark:shadow-[0_24px_60px_rgba(0,0,0,0.4)]
+           sm:rounded-[32px];
   }
 }

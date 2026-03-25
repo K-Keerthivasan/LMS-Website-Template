@@ -22,7 +22,7 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="rounded-full w-9 h-9 text-foreground/70 hover:text-foreground hover:bg-muted"
+      className="rounded-full w-9 h-9 text-foreground/70 hover:text-foreground hover:bg-muted dark:text-foreground/70 dark:hover:bg-muted"
       aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
     >
       {isDark ? (
