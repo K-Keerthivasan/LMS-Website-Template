@@ -55,6 +55,8 @@
 }
 
 :root {
+  --k2-demo-top-offset: 0px;
+  --k2-demo-bottom-offset: 0px;
   --background: #f6f1ff;
   --foreground: #1e0a3c;
   --card: #ffffff;
@@ -87,6 +89,8 @@
 
   body {
     @apply bg-background text-foreground font-sans;
+    padding-top: var(--k2-demo-top-offset);
+    padding-bottom: var(--k2-demo-bottom-offset);
     background-image:
       radial-gradient(circle at top, rgba(255, 214, 10, 0.18), transparent 24%),
       linear-gradient(180deg, #f8f4ff 0%, #f2ebff 100%);
@@ -120,3 +124,4 @@
            sm:rounded-[32px];
   }
 }
+
